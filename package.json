@@ -23,10 +23,11 @@
     "node": ">=22"
   },
   "devDependencies": {
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "web-ext": "10.8.0"
   },
   "overrides": {
-    "node-forge": "1.4.2"
+    "cross-spawn": "7.1.2",
+    "node-forge": "1.4.3"
   }
 }

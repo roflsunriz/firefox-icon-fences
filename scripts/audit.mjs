@@ -27,7 +27,7 @@ const require = createRequire(import.meta.url);
 assert.equal(
   JSON.parse(readFileSync(require.resolve("node-forge/package.json"), "utf8"))
     .version,
-  "1.4.2",
+  "1.4.3",
 );
 const lock = JSON.parse(readFileSync("package-lock.json", "utf8"));
 verifyDeepmergeLayout(lock);
